@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071523">
+  <title>Paw Patrol • Profilini Seç</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky-glow"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Paw Patrol ana sayfa">
+      <span class="brand-shield"><span>🐾</span></span>
+      <span class="brand-name">PAW<span>PATROL</span></span>
+    </a>
+    <div class="top-note"><span class="signal"></span> Sezon Kapalı</div>
+  </header>
+
+  <main id="app">
+    <section id="home" class="screen profile-screen">
+      <div class="intro">
+        <div class="eyebrow"><span>✦</span> CENNETDEN KOVULANLAR <span>✦</span></div>
+        <h1>2026-2027</h1>
+        <p>Devrim Toytepe</p>
+      </div>
+      <div class="profile-grid" id="profileGrid" aria-label="Profil seçimi"></div>
+      <div class="hint"><span class="hint-icon">👆</span> Biyografi</div>
+      <div class="bottom-mark"><span>Eğer sen, sen değilsen sen değilsindir</span><i></i><span>Allahsızlar</span></div>
+    </section>
+    <section id="bio" class="screen bio-screen hidden" aria-live="polite"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
